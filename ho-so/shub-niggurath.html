@@ -35,7 +35,8 @@ font-size:24px;font-weight:600;letter-spacing:.01em}
 .brand img{width:40px;height:40px;border-radius:50%}
 .top nav{display:flex;gap:22px;font-size:15.5px}
 .top nav a{color:var(--bone);text-decoration:none;opacity:.85}.top nav a:hover{opacity:1;text-decoration:underline}
-@media(max-width:620px){.top nav a.hide-s{display:none}.brand span{font-size:21px}}
+@media(max-width:620px){.top{padding:14px 16px}.top nav a.hide-s{display:none}.brand{font-size:21px;gap:9px}.brand img{width:34px;height:34px}.top nav{gap:16px;font-size:15px}}
+.brand,.top nav a{white-space:nowrap}
 
 /* bìa hồ sơ */
 .cover{position:relative;min-height:min(82vh,820px);display:flex;align-items:flex-end;overflow:hidden}
@@ -142,7 +143,7 @@ footer.site nav{display:flex;flex-wrap:wrap;gap:8px 20px}
 <body>
 <a class="skip" href="#noidung">Bỏ qua, tới nội dung</a>
 <header class="top"><a class="brand" href=".././"><img src="../img/logo.webp" alt="" width="40" height="40"><span>Hồ Sơ Cổ Thần</span></a>
-<nav><a href=".././#tat-ca">Tất cả hồ sơ</a><a class="hide-s" href="../ve-kenh.html">Về kênh</a><a href="https://www.youtube.com/@hosocothan">YouTube</a></nav></header>
+<nav><a class="hide-s" href=".././#tat-ca">Tất cả hồ sơ</a><a class="hide-s" href="../ve-kenh.html">Về kênh</a><a href="https://www.youtube.com/@hosocothan">YouTube</a></nav></header>
 <main id="noidung">
 <section class="cover"><img src="../img/shub-niggurath/bia.webp" alt="" fetchpriority="high">
 <div class="in"><p class="tab">Hồ sơ số 9</p><h1>Shub-Niggurath: 300 Năm Thờ Một Cái Tên</h1></div></section>
